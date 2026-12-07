@@ -115,3 +115,10 @@
         };
     };
 };
+
+/ {
+    status_led_device: status_led_device {
+        compatible = "zmk,status-led";
+        led = <&blue_led>;
+    };
+};
