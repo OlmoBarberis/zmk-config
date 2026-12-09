@@ -21,7 +21,11 @@
 include:
   - board: nice_nano//zmk
     shield: cradio_left
+    # Work around upstream status LED module referencing a disabled Kconfig symbol.
+    cmake-args: -DEXTRA_CFLAGS=-DCONFIG_ZMK_STATUS_LED_ADVERTISING=0
   - board: nice_nano//zmk
     shield: cradio_right
+    # Work around upstream status LED module referencing a disabled Kconfig symbol.
+    cmake-args: -DEXTRA_CFLAGS=-DCONFIG_ZMK_STATUS_LED_ADVERTISING=0
   - board: nice_nano//zmk
     shield: settings_reset
